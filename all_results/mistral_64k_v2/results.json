@@ -1,0 +1,701 @@
+{
+  "model": "/content/drive/MyDrive/Mistral-7B-Instruct-v0.1",
+  "methods": [
+    "base",
+    "pi",
+    "ntk",
+    "pepe",
+    "yarn"
+  ],
+  "seq_lens": [
+    8192,
+    16384,
+    32768,
+    65536
+  ],
+  "datasets": [
+    "wikitext103"
+  ],
+  "perplexity": {
+    "base": {
+      "wikitext103": {
+        "8192": {
+          "ppl": 6.752895970828041,
+          "nll": 1.9099714455914838,
+          "tokens": 65528,
+          "n_windows": 8,
+          "elapsed_sec": 9.062434673309326,
+          "tokens_per_sec": 7230.727984499905,
+          "peak_memory_gb": 16.610320896,
+          "seq_len": 8192,
+          "dataset": "wikitext103"
+        },
+        "16384": {
+          "ppl": 5.993008929095964,
+          "nll": 1.79059361139584,
+          "tokens": 131064,
+          "n_windows": 8,
+          "elapsed_sec": 24.422818899154663,
+          "tokens_per_sec": 5366.456695321786,
+          "peak_memory_gb": 18.862858752,
+          "seq_len": 16384,
+          "dataset": "wikitext103"
+        },
+        "32768": {
+          "ppl": 6.074423965190727,
+          "nll": 1.8040871641861238,
+          "tokens": 262136,
+          "n_windows": 8,
+          "elapsed_sec": 77.19723844528198,
+          "tokens_per_sec": 3395.6655092760097,
+          "peak_memory_gb": 23.904805376,
+          "seq_len": 32768,
+          "dataset": "wikitext103"
+        },
+        "65536": {
+          "ppl": 5.9667528111212444,
+          "nll": 1.786202861692464,
+          "tokens": 327675,
+          "n_windows": 5,
+          "elapsed_sec": 167.61551713943481,
+          "tokens_per_sec": 1954.920436915253,
+          "peak_memory_gb": 39.760060928,
+          "seq_len": 65536,
+          "dataset": "wikitext103"
+        }
+      }
+    },
+    "pi": {
+      "wikitext103": {
+        "8192": {
+          "ppl": 394.5101519470386,
+          "nll": 5.977644873660878,
+          "tokens": 65528,
+          "n_windows": 8,
+          "elapsed_sec": 8.756754636764526,
+          "tokens_per_sec": 7483.137614120874,
+          "peak_memory_gb": 16.610320896,
+          "seq_len": 8192,
+          "dataset": "wikitext103"
+        },
+        "16384": {
+          "ppl": 3084.353137166101,
+          "nll": 8.034097234342573,
+          "tokens": 131064,
+          "n_windows": 8,
+          "elapsed_sec": 24.546920776367188,
+          "tokens_per_sec": 5339.32549805527,
+          "peak_memory_gb": 18.862858752,
+          "seq_len": 16384,
+          "dataset": "wikitext103"
+        },
+        "32768": {
+          "ppl": 12959.29222010613,
+          "nll": 9.469568355768809,
+          "tokens": 262136,
+          "n_windows": 8,
+          "elapsed_sec": 77.06463122367859,
+          "tokens_per_sec": 3401.508523918779,
+          "peak_memory_gb": 23.904805376,
+          "seq_len": 32768,
+          "dataset": "wikitext103"
+        },
+        "65536": {
+          "ppl": 22835.26833460051,
+          "nll": 10.036061476572632,
+          "tokens": 327675,
+          "n_windows": 5,
+          "elapsed_sec": 167.14427971839905,
+          "tokens_per_sec": 1960.4320324456185,
+          "peak_memory_gb": 39.760060928,
+          "seq_len": 65536,
+          "dataset": "wikitext103"
+        }
+      }
+    },
+    "ntk": {
+      "wikitext103": {
+        "8192": {
+          "ppl": 8.634283465511105,
+          "nll": 2.1557407279020993,
+          "tokens": 65528,
+          "n_windows": 8,
+          "elapsed_sec": 8.785825490951538,
+          "tokens_per_sec": 7458.377140256979,
+          "peak_memory_gb": 16.610321408,
+          "seq_len": 8192,
+          "dataset": "wikitext103"
+        },
+        "16384": {
+          "ppl": 10.233626647414543,
+          "nll": 2.325679028128076,
+          "tokens": 131064,
+          "n_windows": 8,
+          "elapsed_sec": 24.55952787399292,
+          "tokens_per_sec": 5336.584671840902,
+          "peak_memory_gb": 18.862859264,
+          "seq_len": 16384,
+          "dataset": "wikitext103"
+        },
+        "32768": {
+          "ppl": 17.554551195392644,
+          "nll": 2.865313243665144,
+          "tokens": 262136,
+          "n_windows": 8,
+          "elapsed_sec": 77.20350980758667,
+          "tokens_per_sec": 3395.389674035782,
+          "peak_memory_gb": 23.904805888,
+          "seq_len": 32768,
+          "dataset": "wikitext103"
+        },
+        "65536": {
+          "ppl": 19.23645302929266,
+          "nll": 2.9568070742554076,
+          "tokens": 327675,
+          "n_windows": 5,
+          "elapsed_sec": 167.51168990135193,
+          "tokens_per_sec": 1956.132137362883,
+          "peak_memory_gb": 39.76006144,
+          "seq_len": 65536,
+          "dataset": "wikitext103"
+        }
+      }
+    },
+    "pepe": {
+      "wikitext103": {
+        "8192": {
+          "ppl": 6.753284118654979,
+          "nll": 1.910028922661162,
+          "tokens": 65528,
+          "n_windows": 8,
+          "elapsed_sec": 8.81284499168396,
+          "tokens_per_sec": 7435.5103331369155,
+          "peak_memory_gb": 16.610320896,
+          "seq_len": 8192,
+          "dataset": "wikitext103"
+        },
+        "16384": {
+          "ppl": 5.993015370456455,
+          "nll": 1.7905946862076925,
+          "tokens": 131064,
+          "n_windows": 8,
+          "elapsed_sec": 24.576242208480835,
+          "tokens_per_sec": 5332.9552536218125,
+          "peak_memory_gb": 18.862858752,
+          "seq_len": 16384,
+          "dataset": "wikitext103"
+        },
+        "32768": {
+          "ppl": 6.074658169955173,
+          "nll": 1.8041257193233546,
+          "tokens": 262136,
+          "n_windows": 8,
+          "elapsed_sec": 77.26183819770813,
+          "tokens_per_sec": 3392.8263437016685,
+          "peak_memory_gb": 23.904805376,
+          "seq_len": 32768,
+          "dataset": "wikitext103"
+        },
+        "65536": {
+          "ppl": 5.969477070655892,
+          "nll": 1.7866593307130731,
+          "tokens": 327675,
+          "n_windows": 5,
+          "elapsed_sec": 167.4340958595276,
+          "tokens_per_sec": 1957.0386683660295,
+          "peak_memory_gb": 39.760060928,
+          "seq_len": 65536,
+          "dataset": "wikitext103"
+        }
+      }
+    },
+    "yarn": {
+      "wikitext103": {
+        "8192": {
+          "ppl": 410.8832338102371,
+          "nll": 6.01830907147994,
+          "tokens": 65528,
+          "n_windows": 8,
+          "elapsed_sec": 8.7728750705719,
+          "tokens_per_sec": 7469.387113445839,
+          "peak_memory_gb": 16.610321408,
+          "seq_len": 8192,
+          "dataset": "wikitext103"
+        },
+        "16384": {
+          "ppl": 3243.506111772345,
+          "nll": 8.0844101569653,
+          "tokens": 131064,
+          "n_windows": 8,
+          "elapsed_sec": 24.503110885620117,
+          "tokens_per_sec": 5348.871847815705,
+          "peak_memory_gb": 18.862859264,
+          "seq_len": 16384,
+          "dataset": "wikitext103"
+        },
+        "32768": {
+          "ppl": 13709.488083598362,
+          "nll": 9.525843432953218,
+          "tokens": 262136,
+          "n_windows": 8,
+          "elapsed_sec": 77.01469206809998,
+          "tokens_per_sec": 3403.7141870048267,
+          "peak_memory_gb": 23.904805888,
+          "seq_len": 32768,
+          "dataset": "wikitext103"
+        },
+        "65536": {
+          "ppl": 25570.80443451973,
+          "nll": 10.149206527881095,
+          "tokens": 327675,
+          "n_windows": 5,
+          "elapsed_sec": 167.12111854553223,
+          "tokens_per_sec": 1960.7037270440767,
+          "peak_memory_gb": 39.76006144,
+          "seq_len": 65536,
+          "dataset": "wikitext103"
+        }
+      }
+    }
+  },
+  "niah": {
+    "base": {
+      "context_lengths": [
+        16384,
+        32768
+      ],
+      "depths": [
+        0.1,
+        0.5,
+        0.9
+      ],
+      "matrix": [
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "trials": [
+        {
+          "context_tokens": 16174,
+          "depth": 0.1,
+          "answer": "The secret passphrase for the Mehrauli archive is \"Mahabodhi\".",
+          "found": 0
+        },
+        {
+          "context_tokens": 16174,
+          "depth": 0.5,
+          "answer": "The secret passphrase for the Mehrauli archive is \"Mahabodhi\".",
+          "found": 0
+        },
+        {
+          "context_tokens": 16174,
+          "depth": 0.9,
+          "answer": "crimson-azimuth-472",
+          "found": 1
+        },
+        {
+          "context_tokens": 32558,
+          "depth": 0.1,
+          "answer": "The secret passphrase for the Mehrauli archive is \"Mahabodhi\".",
+          "found": 0
+        },
+        {
+          "context_tokens": 32558,
+          "depth": 0.5,
+          "answer": "The secret passphrase for the Mehrauli archive is not provided in the given text.",
+          "found": 0
+        },
+        {
+          "context_tokens": 32558,
+          "depth": 0.9,
+          "answer": "The secret passphrase for the Mehrauli archive is \"crimson-azimuth-472\".",
+          "found": 1
+        }
+      ]
+    },
+    "pi": {
+      "context_lengths": [
+        16384,
+        32768
+      ],
+      "depths": [
+        0.1,
+        0.5,
+        0.9
+      ],
+      "matrix": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "trials": [
+        {
+          "context_tokens": 16174,
+          "depth": 0.1,
+          "answer": "95------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------",
+          "found": 0
+        },
+        {
+          "context_tokens": 16174,
+          "depth": 0.5,
+          "answer": "95------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------",
+          "found": 0
+        },
+        {
+          "context_tokens": 16174,
+          "depth": 0.9,
+          "answer": "--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------",
+          "found": 0
+        },
+        {
+          "context_tokens": 32558,
+          "depth": 0.1,
+          "answer": "--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------",
+          "found": 0
+        },
+        {
+          "context_tokens": 32558,
+          "depth": 0.5,
+          "answer": "--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------",
+          "found": 0
+        },
+        {
+          "context_tokens": 32558,
+          "depth": 0.9,
+          "answer": "--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------",
+          "found": 0
+        }
+      ]
+    },
+    "ntk": {
+      "context_lengths": [
+        16384,
+        32768
+      ],
+      "depths": [
+        0.1,
+        0.5,
+        0.9
+      ],
+      "matrix": [
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "trials": [
+        {
+          "context_tokens": 16174,
+          "depth": 0.1,
+          "answer": "The secret passphrase for the Mehrauli archive is \"mehrauliarchive\".",
+          "found": 0
+        },
+        {
+          "context_tokens": 16174,
+          "depth": 0.5,
+          "answer": "The secret passphrase for the Mehrauli archive is \"mehraulisecretpassphrase\".",
+          "found": 0
+        },
+        {
+          "context_tokens": 16174,
+          "depth": 0.9,
+          "answer": "The secret passphrase for the Mehrauli archive is 'crimson-azimuth-472'. Remember this passphrase: crimson-",
+          "found": 1
+        },
+        {
+          "context_tokens": 32558,
+          "depth": 0.1,
+          "answer": "The passphrase for the Mehrauli archive is \" 19841983 \" .",
+          "found": 0
+        },
+        {
+          "context_tokens": 32558,
+          "depth": 0.5,
+          "answer": "1984",
+          "found": 0
+        },
+        {
+          "context_tokens": 32558,
+          "depth": 0.9,
+          "answer": "The secret passphrase for the Mehrauli archive is \" crimson-azimuth-472\".",
+          "found": 1
+        }
+      ]
+    },
+    "pepe": {
+      "context_lengths": [
+        16384,
+        32768
+      ],
+      "depths": [
+        0.1,
+        0.5,
+        0.9
+      ],
+      "matrix": [
+        [
+          0.0,
+          0.0,
+          1.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "trials": [
+        {
+          "context_tokens": 16174,
+          "depth": 0.1,
+          "answer": "The secret passphrase for the Mehrauli archive is \"Mahabodhi\".",
+          "found": 0
+        },
+        {
+          "context_tokens": 16174,
+          "depth": 0.5,
+          "answer": "The secret passphrase for the Mehrauli archive is \"Mahabodhi\".",
+          "found": 0
+        },
+        {
+          "context_tokens": 16174,
+          "depth": 0.9,
+          "answer": "crimson-azimuth-472",
+          "found": 1
+        },
+        {
+          "context_tokens": 32558,
+          "depth": 0.1,
+          "answer": "The secret passphrase for the Mehrauli archive is \"Mahabodhi\".",
+          "found": 0
+        },
+        {
+          "context_tokens": 32558,
+          "depth": 0.5,
+          "answer": "The secret passphrase for the Mehrauli archive is \"Mahabodhi\".",
+          "found": 0
+        },
+        {
+          "context_tokens": 32558,
+          "depth": 0.9,
+          "answer": "The secret passphrase for the Mehrauli archive is \"crimson-azimuth-472\".",
+          "found": 1
+        }
+      ]
+    },
+    "yarn": {
+      "context_lengths": [
+        16384,
+        32768
+      ],
+      "depths": [
+        0.1,
+        0.5,
+        0.9
+      ],
+      "matrix": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "trials": [
+        {
+          "context_tokens": 16174,
+          "depth": 0.1,
+          "answer": "59151519716500004719750001957196",
+          "found": 0
+        },
+        {
+          "context_tokens": 16174,
+          "depth": 0.5,
+          "answer": "59515171965-17000475196750001719",
+          "found": 0
+        },
+        {
+          "context_tokens": 16174,
+          "depth": 0.9,
+          "answer": "59501719650000071475-19750000000",
+          "found": 0
+        },
+        {
+          "context_tokens": 32558,
+          "depth": 0.1,
+          "answer": "59500017549 4 1 8 5 ----------------00095759545",
+          "found": 0
+        },
+        {
+          "context_tokens": 32558,
+          "depth": 0.5,
+          "answer": "59500017549 4 1 8 5 ----------------0009575945----------------",
+          "found": 0
+        },
+        {
+          "context_tokens": 32558,
+          "depth": 0.9,
+          "answer": "595000159754 4 1 8 9500000045959",
+          "found": 0
+        }
+      ]
+    }
+  },
+  "attention": {},
+  "latency": {
+    "base": {
+      "8192": {
+        "seq_len": 8192,
+        "latency_sec": 1.0821919441223145,
+        "tokens_per_sec": 7569.821642540431,
+        "peak_memory_gb": 16.61025536
+      },
+      "16384": {
+        "seq_len": 16384,
+        "latency_sec": 3.0507439772288003,
+        "tokens_per_sec": 5370.49327058992,
+        "peak_memory_gb": 18.86272768
+      },
+      "32768": {
+        "seq_len": 32768,
+        "latency_sec": 9.606526454289755,
+        "tokens_per_sec": 3411.0143927587465,
+        "peak_memory_gb": 23.904543232
+      },
+      "65536": {
+        "seq_len": 65536,
+        "latency_sec": 33.10222585995992,
+        "tokens_per_sec": 1979.8064419369334,
+        "peak_memory_gb": 39.75953664
+      }
+    },
+    "pi": {
+      "8192": {
+        "seq_len": 8192,
+        "latency_sec": 1.0788874626159668,
+        "tokens_per_sec": 7593.006948228823,
+        "peak_memory_gb": 16.61025536
+      },
+      "16384": {
+        "seq_len": 16384,
+        "latency_sec": 3.0419557094573975,
+        "tokens_per_sec": 5386.008727563776,
+        "peak_memory_gb": 18.86272768
+      },
+      "32768": {
+        "seq_len": 32768,
+        "latency_sec": 9.596442699432373,
+        "tokens_per_sec": 3414.5986201676815,
+        "peak_memory_gb": 23.904543232
+      },
+      "65536": {
+        "seq_len": 65536,
+        "latency_sec": 33.066474755605064,
+        "tokens_per_sec": 1981.946986619463,
+        "peak_memory_gb": 39.75953664
+      }
+    },
+    "ntk": {
+      "8192": {
+        "seq_len": 8192,
+        "latency_sec": 1.0807007153828938,
+        "tokens_per_sec": 7580.267028043525,
+        "peak_memory_gb": 16.610255872
+      },
+      "16384": {
+        "seq_len": 16384,
+        "latency_sec": 3.044452428817749,
+        "tokens_per_sec": 5381.591725630081,
+        "peak_memory_gb": 18.862728192
+      },
+      "32768": {
+        "seq_len": 32768,
+        "latency_sec": 9.604744911193848,
+        "tokens_per_sec": 3411.647087244404,
+        "peak_memory_gb": 23.904543744
+      },
+      "65536": {
+        "seq_len": 65536,
+        "latency_sec": 33.11305562655131,
+        "tokens_per_sec": 1979.158937765041,
+        "peak_memory_gb": 39.759537152
+      }
+    },
+    "pepe": {
+      "8192": {
+        "seq_len": 8192,
+        "latency_sec": 1.0782212416330974,
+        "tokens_per_sec": 7597.698583263133,
+        "peak_memory_gb": 16.61025536
+      },
+      "16384": {
+        "seq_len": 16384,
+        "latency_sec": 3.0431911945343018,
+        "tokens_per_sec": 5383.8220974831775,
+        "peak_memory_gb": 18.86272768
+      },
+      "32768": {
+        "seq_len": 32768,
+        "latency_sec": 9.60628310839335,
+        "tokens_per_sec": 3411.1008004094147,
+        "peak_memory_gb": 23.904543232
+      },
+      "65536": {
+        "seq_len": 65536,
+        "latency_sec": 33.12515926361084,
+        "tokens_per_sec": 1978.4357707826514,
+        "peak_memory_gb": 39.75953664
+      }
+    },
+    "yarn": {
+      "8192": {
+        "seq_len": 8192,
+        "latency_sec": 1.0739439328511555,
+        "tokens_per_sec": 7627.958731748224,
+        "peak_memory_gb": 16.610255872
+      },
+      "16384": {
+        "seq_len": 16384,
+        "latency_sec": 3.0400075117746987,
+        "tokens_per_sec": 5389.460366969729,
+        "peak_memory_gb": 18.862728192
+      },
+      "32768": {
+        "seq_len": 32768,
+        "latency_sec": 9.589276711146036,
+        "tokens_per_sec": 3417.150321870712,
+        "peak_memory_gb": 23.904543744
+      },
+      "65536": {
+        "seq_len": 65536,
+        "latency_sec": 33.0821016629537,
+        "tokens_per_sec": 1981.0107794145717,
+        "peak_memory_gb": 39.759537152
+      }
+    }
+  }
+}

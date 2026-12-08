@@ -1,0 +1,1387 @@
+{
+  "model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+  "methods": [
+    "base",
+    "pi",
+    "ntk",
+    "pepe",
+    "yarn"
+  ],
+  "seq_lens": [
+    2048,
+    4096,
+    8192,
+    16384,
+    32768
+  ],
+  "datasets": [
+    "wikitext103"
+  ],
+  "perplexity": {
+    "base": {
+      "wikitext103": {
+        "2048": {
+          "ppl": 7.423313671553638,
+          "nll": 2.004625543951988,
+          "tokens": 16376,
+          "n_windows": 8,
+          "elapsed_sec": 1.654968500137329,
+          "tokens_per_sec": 9895.052382351158,
+          "peak_memory_gb": 3.0988928,
+          "seq_len": 2048,
+          "dataset": "wikitext103"
+        },
+        "4096": {
+          "ppl": 131.90383890814545,
+          "nll": 4.882073163986206,
+          "tokens": 32760,
+          "n_windows": 8,
+          "elapsed_sec": 0.6490426063537598,
+          "tokens_per_sec": 50474.344333173416,
+          "peak_memory_gb": 3.984972288,
+          "seq_len": 4096,
+          "dataset": "wikitext103"
+        },
+        "8192": {
+          "ppl": 1269.2816365892043,
+          "nll": 7.146206378936768,
+          "tokens": 65528,
+          "n_windows": 8,
+          "elapsed_sec": 1.3066620826721191,
+          "tokens_per_sec": 50149.155523052665,
+          "peak_memory_gb": 5.759228416,
+          "seq_len": 8192,
+          "dataset": "wikitext103"
+        },
+        "16384": {
+          "ppl": 4409.616095731946,
+          "nll": 8.391542911529541,
+          "tokens": 131064,
+          "n_windows": 8,
+          "elapsed_sec": 2.9890429973602295,
+          "tokens_per_sec": 43848.1480914624,
+          "peak_memory_gb": 9.307740672,
+          "seq_len": 16384,
+          "dataset": "wikitext103"
+        },
+        "32768": {
+          "ppl": 8477.737741164803,
+          "nll": 9.045198917388916,
+          "tokens": 262136,
+          "n_windows": 8,
+          "elapsed_sec": 7.987229824066162,
+          "tokens_per_sec": 32819.388670921086,
+          "peak_memory_gb": 16.404765184,
+          "seq_len": 32768,
+          "dataset": "wikitext103"
+        }
+      }
+    },
+    "pi": {
+      "wikitext103": {
+        "2048": {
+          "ppl": 348.5904129633719,
+          "nll": 5.8538976311683655,
+          "tokens": 16376,
+          "n_windows": 8,
+          "elapsed_sec": 0.317150354385376,
+          "tokens_per_sec": 51634.815391381155,
+          "peak_memory_gb": 3.0988928,
+          "seq_len": 2048,
+          "dataset": "wikitext103"
+        },
+        "4096": {
+          "ppl": 358.97454770195475,
+          "nll": 5.883251488208771,
+          "tokens": 32760,
+          "n_windows": 8,
+          "elapsed_sec": 0.631683349609375,
+          "tokens_per_sec": 51861.427122083194,
+          "peak_memory_gb": 3.984972288,
+          "seq_len": 4096,
+          "dataset": "wikitext103"
+        },
+        "8192": {
+          "ppl": 376.0987383069929,
+          "nll": 5.929851710796356,
+          "tokens": 65528,
+          "n_windows": 8,
+          "elapsed_sec": 1.2898075580596924,
+          "tokens_per_sec": 50804.4782266405,
+          "peak_memory_gb": 5.759228416,
+          "seq_len": 8192,
+          "dataset": "wikitext103"
+        },
+        "16384": {
+          "ppl": 398.7832050363387,
+          "nll": 5.98841792345047,
+          "tokens": 131064,
+          "n_windows": 8,
+          "elapsed_sec": 3.0186448097229004,
+          "tokens_per_sec": 43418.158896286695,
+          "peak_memory_gb": 9.307740672,
+          "seq_len": 16384,
+          "dataset": "wikitext103"
+        },
+        "32768": {
+          "ppl": 416.3170513141888,
+          "nll": 6.031447112560272,
+          "tokens": 262136,
+          "n_windows": 8,
+          "elapsed_sec": 8.030027627944946,
+          "tokens_per_sec": 32644.47049817762,
+          "peak_memory_gb": 16.404765184,
+          "seq_len": 32768,
+          "dataset": "wikitext103"
+        }
+      }
+    },
+    "ntk": {
+      "wikitext103": {
+        "2048": {
+          "ppl": 9.653083276762668,
+          "nll": 2.2672773748636246,
+          "tokens": 16376,
+          "n_windows": 8,
+          "elapsed_sec": 0.33154869079589844,
+          "tokens_per_sec": 49392.443567455,
+          "peak_memory_gb": 3.098893312,
+          "seq_len": 2048,
+          "dataset": "wikitext103"
+        },
+        "4096": {
+          "ppl": 10.207554560224922,
+          "nll": 2.3231280893087387,
+          "tokens": 32760,
+          "n_windows": 8,
+          "elapsed_sec": 0.6284444332122803,
+          "tokens_per_sec": 52128.71380298169,
+          "peak_memory_gb": 3.9849728,
+          "seq_len": 4096,
+          "dataset": "wikitext103"
+        },
+        "8192": {
+          "ppl": 12.111332789875961,
+          "nll": 2.494141608476639,
+          "tokens": 65528,
+          "n_windows": 8,
+          "elapsed_sec": 1.2993454933166504,
+          "tokens_per_sec": 50431.54444837931,
+          "peak_memory_gb": 5.759228928,
+          "seq_len": 8192,
+          "dataset": "wikitext103"
+        },
+        "16384": {
+          "ppl": 15.683359607095502,
+          "nll": 2.7526002526283264,
+          "tokens": 131064,
+          "n_windows": 8,
+          "elapsed_sec": 3.0038905143737793,
+          "tokens_per_sec": 43631.41711485543,
+          "peak_memory_gb": 9.307741184,
+          "seq_len": 16384,
+          "dataset": "wikitext103"
+        },
+        "32768": {
+          "ppl": 205.6982631844909,
+          "nll": 5.326410353183746,
+          "tokens": 262136,
+          "n_windows": 8,
+          "elapsed_sec": 8.008426904678345,
+          "tokens_per_sec": 32732.52077094766,
+          "peak_memory_gb": 16.404765696,
+          "seq_len": 32768,
+          "dataset": "wikitext103"
+        }
+      }
+    },
+    "pepe": {
+      "wikitext103": {
+        "2048": {
+          "ppl": 7.423570526334432,
+          "nll": 2.0046601444482803,
+          "tokens": 16376,
+          "n_windows": 8,
+          "elapsed_sec": 0.32214808464050293,
+          "tokens_per_sec": 50833.76490744804,
+          "peak_memory_gb": 3.0988928,
+          "seq_len": 2048,
+          "dataset": "wikitext103"
+        },
+        "4096": {
+          "ppl": 12.859523414829853,
+          "nll": 2.5540846586227417,
+          "tokens": 32760,
+          "n_windows": 8,
+          "elapsed_sec": 0.6287744045257568,
+          "tokens_per_sec": 52101.35744108209,
+          "peak_memory_gb": 3.984972288,
+          "seq_len": 4096,
+          "dataset": "wikitext103"
+        },
+        "8192": {
+          "ppl": 37.89516498186551,
+          "nll": 3.6348235309123993,
+          "tokens": 65528,
+          "n_windows": 8,
+          "elapsed_sec": 1.300053596496582,
+          "tokens_per_sec": 50404.075783172746,
+          "peak_memory_gb": 5.759228416,
+          "seq_len": 8192,
+          "dataset": "wikitext103"
+        },
+        "16384": {
+          "ppl": 86.59925853383155,
+          "nll": 4.461291253566742,
+          "tokens": 131064,
+          "n_windows": 8,
+          "elapsed_sec": 3.015209436416626,
+          "tokens_per_sec": 43467.62729548922,
+          "peak_memory_gb": 9.307740672,
+          "seq_len": 16384,
+          "dataset": "wikitext103"
+        },
+        "32768": {
+          "ppl": 204.5079941985953,
+          "nll": 5.32060706615448,
+          "tokens": 262136,
+          "n_windows": 8,
+          "elapsed_sec": 8.042387008666992,
+          "tokens_per_sec": 32594.303123874222,
+          "peak_memory_gb": 16.404765184,
+          "seq_len": 32768,
+          "dataset": "wikitext103"
+        }
+      }
+    },
+    "yarn": {
+      "wikitext103": {
+        "2048": {
+          "ppl": 368.9674714983626,
+          "nll": 5.910708487033844,
+          "tokens": 16376,
+          "n_windows": 8,
+          "elapsed_sec": 0.30952978134155273,
+          "tokens_per_sec": 52906.05617664231,
+          "peak_memory_gb": 3.098893312,
+          "seq_len": 2048,
+          "dataset": "wikitext103"
+        },
+        "4096": {
+          "ppl": 907.463323169107,
+          "nll": 6.8106531500816345,
+          "tokens": 32760,
+          "n_windows": 8,
+          "elapsed_sec": 0.6502182483673096,
+          "tokens_per_sec": 50383.083037518525,
+          "peak_memory_gb": 3.9849728,
+          "seq_len": 4096,
+          "dataset": "wikitext103"
+        },
+        "8192": {
+          "ppl": 2100.82209036163,
+          "nll": 7.650084018707275,
+          "tokens": 65528,
+          "n_windows": 8,
+          "elapsed_sec": 1.2781791687011719,
+          "tokens_per_sec": 51266.67810318533,
+          "peak_memory_gb": 5.759228928,
+          "seq_len": 8192,
+          "dataset": "wikitext103"
+        },
+        "16384": {
+          "ppl": 4178.397013679841,
+          "nll": 8.337682962417603,
+          "tokens": 131064,
+          "n_windows": 8,
+          "elapsed_sec": 2.9965767860412598,
+          "tokens_per_sec": 43737.908072479935,
+          "peak_memory_gb": 9.307741184,
+          "seq_len": 16384,
+          "dataset": "wikitext103"
+        },
+        "32768": {
+          "ppl": 11933.844494487928,
+          "nll": 9.387133717536926,
+          "tokens": 262136,
+          "n_windows": 8,
+          "elapsed_sec": 7.982856750488281,
+          "tokens_per_sec": 32837.367397826114,
+          "peak_memory_gb": 16.404765696,
+          "seq_len": 32768,
+          "dataset": "wikitext103"
+        }
+      }
+    }
+  },
+  "niah": {
+    "base": {
+      "context_lengths": [
+        4096,
+        8192,
+        16384,
+        32768
+      ],
+      "depths": [
+        0.1,
+        0.5,
+        0.9
+      ],
+      "matrix": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "trials": [
+        {
+          "context_tokens": 4096,
+          "depth": 0.1,
+          "answer": "the , - V V V V V of V V V and the the the , , , , the , the V , , Sen, Sen, Vs",
+          "found": 0
+        },
+        {
+          "context_tokens": 4096,
+          "depth": 0.1,
+          "answer": "the , - V V V V V of V V V and the the the , , , , the , the V , , Sen, Sen, Vs",
+          "found": 0
+        },
+        {
+          "context_tokens": 4096,
+          "depth": 0.5,
+          "answer": "Vs - V V V V, V, V V , the the the V V V V the the Vs Vs Vs Vot Vs",
+          "found": 0
+        },
+        {
+          "context_tokens": 4096,
+          "depth": 0.5,
+          "answer": "Vs - V V V V, V, V V , the the the V V V V the the Vs Vs Vs Vot Vs",
+          "found": 0
+        },
+        {
+          "context_tokens": 4096,
+          "depth": 0.9,
+          "answer": "Vs, V V V V, V, V V , the the the V V V V the Vs Vs Vs Vsot Vs",
+          "found": 0
+        },
+        {
+          "context_tokens": 4096,
+          "depth": 0.9,
+          "answer": "Vs, V V V V, V, V V , the the the V V V V the Vs Vs Vs Vsot Vs",
+          "found": 0
+        },
+        {
+          "context_tokens": 8192,
+          "depth": 0.1,
+          "answer": "andtycicaliciccsicicicicicssicicotcticotcningcningalicototicoticotcs",
+          "found": 0
+        },
+        {
+          "context_tokens": 8192,
+          "depth": 0.1,
+          "answer": "andtycicaliciccsicicicicicssicicotcticotcningcningalicototicoticotcs",
+          "found": 0
+        },
+        {
+          "context_tokens": 8192,
+          "depth": 0.5,
+          "answer": "altyningtyningtyewsottymingningningningningalningalotningalningalningalotototototningning",
+          "found": 0
+        },
+        {
+          "context_tokens": 8192,
+          "depth": 0.5,
+          "answer": "altyningtyningtyewsottymingningningningningalningalotningalningalningalotototototningning",
+          "found": 0
+        },
+        {
+          "context_tokens": 8192,
+          "depth": 0.9,
+          "answer": "alningtyoottyewsottymingningssiveotningaryssalningningalningalningalototototningning",
+          "found": 0
+        },
+        {
+          "context_tokens": 8192,
+          "depth": 0.9,
+          "answer": "alningtyoottyewsottymingningssiveotningaryssalningningalningalningalototototningning",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.1,
+          "answer": "iwicsixictionrykedicalirictionrykedicalicctionryvilicsixivtyvilixicsicicalicixixicical",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.1,
+          "answer": "iwicsixictionrykedicalirictionrykedicalicctionryvilicsixivtyvilixicsicicalicixixicical",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.5,
+          "answer": "kyctionicctionicicalsixiwictionicalicalionryiwictionicsicalgingicctionrykedicalicicalicctionicical",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.5,
+          "answer": "kyctionicctionicicalsixiwictionicalicalionryiwictionicsicalgingicctionrykedicalicicalicctionicical",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.9,
+          "answer": "kyctionicctionkykedicalionryiwicalicalicalionryiwictivectionrykedicalionionrykedicalicctionionctionion",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.9,
+          "answer": "kyctionicctionkykedicalionryiwicalicalicalionryiwictivectionrykedicalionionrykedicalicctionionctionion",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.1,
+          "answer": "oo,orheoheoororheo,orheooheo,or.andooheooheoheo",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.1,
+          "answer": "oo,orheoheoororheo,orheooheo,or.andooheooheoheo",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.5,
+          "answer": "and,andorororororooheorogoheorororeseoooheooheoooooo",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.5,
+          "answer": "and,andorororororooheorogoheorororeseoooheooheoooooo",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.9,
+          "answer": "and,andorororororheoheorogoheorororeseoooheooheoooooo",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.9,
+          "answer": "and,andorororororheoheorogoheorororeseoooheooheoooooo",
+          "found": 0
+        }
+      ]
+    },
+    "pi": {
+      "context_lengths": [
+        4096,
+        8192,
+        16384,
+        32768
+      ],
+      "depths": [
+        0.1,
+        0.5,
+        0.9
+      ],
+      "matrix": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "trials": [
+        {
+          "context_tokens": 4096,
+          "depth": 0.1,
+          "answer": "I's of the game , the game , the 1 , the 10 , 10 10 10 10",
+          "found": 0
+        },
+        {
+          "context_tokens": 4096,
+          "depth": 0.1,
+          "answer": "I's of the game , the game , the 1 , the 10 , 10 10 10 10",
+          "found": 0
+        },
+        {
+          "context_tokens": 4096,
+          "depth": 0.5,
+          "answer": "I's of the game , the game , the 1 , the 1 , 10 , 10 , 10 , 1",
+          "found": 0
+        },
+        {
+          "context_tokens": 4096,
+          "depth": 0.5,
+          "answer": "I's of the game , the game , the 1 , the 1 , 10 , 10 , 10 , 1",
+          "found": 0
+        },
+        {
+          "context_tokens": 4096,
+          "depth": 0.9,
+          "answer": "I's of the game , the 1 , 1 , 10 , 10 , 10 , 10 , 1",
+          "found": 0
+        },
+        {
+          "context_tokens": 4096,
+          "depth": 0.9,
+          "answer": "I's of the game , the 1 , 1 , 10 , 10 , 10 , 10 , 1",
+          "found": 0
+        },
+        {
+          "context_tokens": 8192,
+          "depth": 0.1,
+          "answer": "The 10 , 10 , 10 , 10. The 10.0 , 1000000",
+          "found": 0
+        },
+        {
+          "context_tokens": 8192,
+          "depth": 0.1,
+          "answer": "The 10 , 10 , 10 , 10. The 10.0 , 1000000",
+          "found": 0
+        },
+        {
+          "context_tokens": 8192,
+          "depth": 0.5,
+          "answer": "10 , 10 , 10 , 10. The 10.0.0 of the 10000",
+          "found": 0
+        },
+        {
+          "context_tokens": 8192,
+          "depth": 0.5,
+          "answer": "10 , 10 , 10 , 10. The 10.0.0 of the 10000",
+          "found": 0
+        },
+        {
+          "context_tokens": 8192,
+          "depth": 0.9,
+          "answer": "10 , 10 , 10. The 10 , 10.0th of the 100000",
+          "found": 0
+        },
+        {
+          "context_tokens": 8192,
+          "depth": 0.9,
+          "answer": "10 , 10 , 10. The 10 , 10.0th of the 100000",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.1,
+          "answer": "the team , the 1 , the 1 , the 1 , 1st 1st 1stillustration of the 1st",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.1,
+          "answer": "the team , the 1 , the 1 , the 1 , 1st 1st 1stillustration of the 1st",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.5,
+          "answer": "the 1 , the 1 , the 1 , 1 , 10 of the 1st 1st 1stillustration of",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.5,
+          "answer": "the 1 , the 1 , the 1 , 1 , 10 of the 1st 1st 1stillustration of",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.9,
+          "answer": "the 1 , the 1 , the 1 , 1 , 10 of the 10 1st 1stillustration of",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.9,
+          "answer": "the 1 , the 1 , the 1 , 1 , 10 of the 10 1st 1stillustration of",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.1,
+          "answer": "10 , 10 , 10 , 10 , 10 10 100000000",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.1,
+          "answer": "10 , 10 , 10 , 10 , 10 10 100000000",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.5,
+          "answer": "10 , 10 , 10 , 10 , 10 10 100000000",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.5,
+          "answer": "10 , 10 , 10 , 10 , 10 10 100000000",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.9,
+          "answer": "10 , 10 , 10 , 10 , 10 10 100000000",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.9,
+          "answer": "10 , 10 , 10 , 10 , 10 10 100000000",
+          "found": 0
+        }
+      ]
+    },
+    "ntk": {
+      "context_lengths": [
+        4096,
+        8192,
+        16384,
+        32768
+      ],
+      "depths": [
+        0.1,
+        0.5,
+        0.9
+      ],
+      "matrix": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "trials": [
+        {
+          "context_tokens": 4096,
+          "depth": 0.1,
+          "answer": "\"Major\"",
+          "found": 0
+        },
+        {
+          "context_tokens": 4096,
+          "depth": 0.1,
+          "answer": "\"Major\"",
+          "found": 0
+        },
+        {
+          "context_tokens": 4096,
+          "depth": 0.5,
+          "answer": "The secret passphrase for the Mehrauli archive is \" \u3082\u3057\u3082\u541b\u304c\u9858\u3046\u306e\u306a\u3089 \" ( lit . V",
+          "found": 0
+        },
+        {
+          "context_tokens": 4096,
+          "depth": 0.5,
+          "answer": "The secret passphrase for the Mehrauli archive is \" \u3082\u3057\u3082\u541b\u304c\u9858\u3046\u306e\u306a\u3089 \" ( lit . V",
+          "found": 0
+        },
+        {
+          "context_tokens": 4096,
+          "depth": 0.9,
+          "answer": "The secret passphrase for the Mehrauli archive is a reference to the first game in the Valkyria Chronicles series .",
+          "found": 0
+        },
+        {
+          "context_tokens": 4096,
+          "depth": 0.9,
+          "answer": "The secret passphrase for the Mehrauli archive is a reference to the first game in the Valkyria Chronicles series .",
+          "found": 0
+        },
+        {
+          "context_tokens": 8192,
+          "depth": 0.1,
+          "answer": "\"The Battlefield 3: The Wound Taken for Someone's Sake\"",
+          "found": 0
+        },
+        {
+          "context_tokens": 8192,
+          "depth": 0.1,
+          "answer": "\"The Battlefield 3: The Wound Taken for Someone's Sake\"",
+          "found": 0
+        },
+        {
+          "context_tokens": 8192,
+          "depth": 0.5,
+          "answer": "\" The Battlefield 3 : The Wound Taken for Someone 's Sake \" ( \u6226\u5834\u306e\u30f4\u30a1\u30eb\u30ad\u30e5\u30ea\u30a2",
+          "found": 0
+        },
+        {
+          "context_tokens": 8192,
+          "depth": 0.5,
+          "answer": "\" The Battlefield 3 : The Wound Taken for Someone 's Sake \" ( \u6226\u5834\u306e\u30f4\u30a1\u30eb\u30ad\u30e5\u30ea\u30a2",
+          "found": 0
+        },
+        {
+          "context_tokens": 8192,
+          "depth": 0.9,
+          "answer": "The Confederate ordnance establishment at Little Rock Arsenal was reactivated in August , 1862 , and the Confederate Navy Department",
+          "found": 0
+        },
+        {
+          "context_tokens": 8192,
+          "depth": 0.9,
+          "answer": "The Confederate ordnance establishment at Little Rock Arsenal was reactivated in August , 1862 , and the Confederate Navy Department",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.1,
+          "answer": "10 @- @-era , the 19 @-100 @-10 @-19th @-era , the",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.1,
+          "answer": "10 @- @-era , the 19 @-100 @-10 @-19th @-era , the",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.5,
+          "answer": "19 @-10 @-19th , the first @-19th @-10 @-10th @- @-",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.5,
+          "answer": "19 @-10 @-19th , the first @-19th @-10 @-10th @- @-",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.9,
+          "answer": "19 @-10 @-19th , the first @-19th @-10 @-19th @- @-",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.9,
+          "answer": "19 @-10 @-19th , the first @-19th @-10 @-19th @- @-",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.1,
+          "answer": "theotot, the En, the , theototototot and the to the to the to and to the to the to the to the to",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.1,
+          "answer": "theotot, the En, the , theototototot and the to the to the to and to the to the to the to the to",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.5,
+          "answer": "the the the - the - the - the - to the - the - the to the to the to the and to to the to the to the - the",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.5,
+          "answer": "the the the - the - the - the - to the - the - the to the to the to the and to to the to the to the - the",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.9,
+          "answer": "the the the - the - the - the - to - the - the to the to - to the to and to to the to the to the - the",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.9,
+          "answer": "the the the - the - the - the - to - the - the to the to - to the to and to to the to the to the - the",
+          "found": 0
+        }
+      ]
+    },
+    "pepe": {
+      "context_lengths": [
+        4096,
+        8192,
+        16384,
+        32768
+      ],
+      "depths": [
+        0.1,
+        0.5,
+        0.9
+      ],
+      "matrix": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "trials": [
+        {
+          "context_tokens": 4096,
+          "depth": 0.1,
+          "answer": "3 with with the the , with the , , thevals, , , , , , , , , , , , , to to to , as ,",
+          "found": 0
+        },
+        {
+          "context_tokens": 4096,
+          "depth": 0.1,
+          "answer": "3 with with the the , with the , , thevals, , , , , , , , , , , , , to to to , as ,",
+          "found": 0
+        },
+        {
+          "context_tokens": 4096,
+          "depth": 0.5,
+          "answer": "3 with with , , , , , , , , , , , , , , , , , , , , , Vs to to to sen as as",
+          "found": 0
+        },
+        {
+          "context_tokens": 4096,
+          "depth": 0.5,
+          "answer": "3 with with , , , , , , , , , , , , , , , , , , , , , Vs to to to sen as as",
+          "found": 0
+        },
+        {
+          "context_tokens": 4096,
+          "depth": 0.9,
+          "answer": "3 with with , , , , , , , , , , , , , , , , , , , , , Vs to to to sen as as",
+          "found": 0
+        },
+        {
+          "context_tokens": 4096,
+          "depth": 0.9,
+          "answer": "3 with with , , , , , , , , , , , , , , , , , , , , , Vs to to to sen as as",
+          "found": 0
+        },
+        {
+          "context_tokens": 8192,
+          "depth": 0.1,
+          "answer": "Vs, and. , , , and. and. , ,. and. and. ,. and. and. and. , , , , ,",
+          "found": 0
+        },
+        {
+          "context_tokens": 8192,
+          "depth": 0.1,
+          "answer": "Vs, and. , , , and. and. , ,. and. and. ,. and. and. and. , , , , ,",
+          "found": 0
+        },
+        {
+          "context_tokens": 8192,
+          "depth": 0.5,
+          "answer": "Vs, and. , , , , and. , , ,. and. and. ,. ,. , , , , , , , , ,",
+          "found": 0
+        },
+        {
+          "context_tokens": 8192,
+          "depth": 0.5,
+          "answer": "Vs, and. , , , , and. , , ,. and. and. ,. ,. , , , , , , , , ,",
+          "found": 0
+        },
+        {
+          "context_tokens": 8192,
+          "depth": 0.9,
+          "answer": "Vs. , , , , , and. and. , ,. and. , ,. ,. ,. ,. , . , . , ,",
+          "found": 0
+        },
+        {
+          "context_tokens": 8192,
+          "depth": 0.9,
+          "answer": "Vs. , , , , , and. and. , ,. and. , ,. ,. ,. ,. , . , . , ,",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.1,
+          "answer": ",- and the\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.1,
+          "answer": ",- and the\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.5,
+          "answer": ",- and the\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.5,
+          "answer": ",- and the\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.9,
+          "answer": ",- and the\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.9,
+          "answer": ",- and the\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc\u30fc",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.1,
+          "answer": "V , ' andsalsalsive ' andized ,alsalsalsorsalsive '-alsalsivealsalsalsing , ' andalsic",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.1,
+          "answer": "V , ' andsalsalsive ' andized ,alsalsalsorsalsive '-alsalsivealsalsalsing , ' andalsic",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.5,
+          "answer": "- , , , ' andalsalsalsalsive ' toalsived ,alsive '- , '-alsive ' and ' andalsorys",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.5,
+          "answer": "- , , , ' andalsalsalsalsive ' toalsived ,alsive '- , '-alsive ' and ' andalsorys",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.9,
+          "answer": "- , , ' andalsalsalsing , ' toalsive ' to , '- , ' andsalsalsive ' to ,alsalory",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.9,
+          "answer": "- , , ' andalsalsalsing , ' toalsive ' to , '- , ' andsalsalsive ' to ,alsalory",
+          "found": 0
+        }
+      ]
+    },
+    "yarn": {
+      "context_lengths": [
+        4096,
+        8192,
+        16384,
+        32768
+      ],
+      "depths": [
+        0.1,
+        0.5,
+        0.9
+      ],
+      "matrix": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "trials": [
+        {
+          "context_tokens": 4096,
+          "depth": 0.1,
+          "answer": "senss,s,s,s,s,s,s,s,s,s,s,s,s,s,s, Un",
+          "found": 0
+        },
+        {
+          "context_tokens": 4096,
+          "depth": 0.1,
+          "answer": "senss,s,s,s,s,s,s,s,s,s,s,s,s,s,s, Un",
+          "found": 0
+        },
+        {
+          "context_tokens": 4096,
+          "depth": 0.5,
+          "answer": "senss. Unsss,sss,s,s,s,s,s,s,s,s,s,ss,ss,",
+          "found": 0
+        },
+        {
+          "context_tokens": 4096,
+          "depth": 0.5,
+          "answer": "senss. Unsss,sss,s,s,s,s,s,s,s,s,s,ss,ss,",
+          "found": 0
+        },
+        {
+          "context_tokens": 4096,
+          "depth": 0.9,
+          "answer": "senss. Unsss,sss,s,s,s,s,s,s,s,s,s,ss,ss,",
+          "found": 0
+        },
+        {
+          "context_tokens": 4096,
+          "depth": 0.9,
+          "answer": "senss. Unsss,sss,s,s,s,s,s,s,s,s,s,ss,ss,",
+          "found": 0
+        },
+        {
+          "context_tokens": 8192,
+          "depth": 0.1,
+          "answer": "ssssssssssssssssssssssssssssssssssssssssssssssssssssssssss.ss.",
+          "found": 0
+        },
+        {
+          "context_tokens": 8192,
+          "depth": 0.1,
+          "answer": "ssssssssssssssssssssssssssssssssssssssssssssssssssssssssss.ss.",
+          "found": 0
+        },
+        {
+          "context_tokens": 8192,
+          "depth": 0.5,
+          "answer": "ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss",
+          "found": 0
+        },
+        {
+          "context_tokens": 8192,
+          "depth": 0.5,
+          "answer": "ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss",
+          "found": 0
+        },
+        {
+          "context_tokens": 8192,
+          "depth": 0.9,
+          "answer": "ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss",
+          "found": 0
+        },
+        {
+          "context_tokens": 8192,
+          "depth": 0.9,
+          "answer": "ssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssssss",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.1,
+          "answer": ".. and. and...........................",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.1,
+          "answer": ".. and. and...........................",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.5,
+          "answer": "................................",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.5,
+          "answer": "................................",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.9,
+          "answer": "................................",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.9,
+          "answer": "................................",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.1,
+          "answer": "oopevorayeopeeopeeoropeeoraheoraheoraheoraheoraheoraheor",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.1,
+          "answer": "oopevorayeopeeopeeoropeeoraheoraheoraheoraheoraheoraheor",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.5,
+          "answer": "ovivivivivorororororororor theooruevorahookeo ando ando andayeoke",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.5,
+          "answer": "ovivivivivorororororororor theooruevorahookeo ando ando andayeoke",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.9,
+          "answer": "ooruevorahoorahooraho ando ando ando ando ando andayeurovuevivue",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.9,
+          "answer": "ooruevorahoorahooraho ando ando ando ando ando andayeurovuevivue",
+          "found": 0
+        }
+      ]
+    }
+  },
+  "attention": {},
+  "latency": {
+    "base": {
+      "2048": {
+        "seq_len": 2048,
+        "latency_sec": 0.032551209131876625,
+        "tokens_per_sec": 62916.24964537622,
+        "peak_memory_gb": 2.397377024
+      },
+      "4096": {
+        "seq_len": 4096,
+        "latency_sec": 0.07240525881449382,
+        "tokens_per_sec": 56570.4766071505,
+        "peak_memory_gb": 2.581942784
+      },
+      "8192": {
+        "seq_len": 8192,
+        "latency_sec": 0.15151087443033853,
+        "tokens_per_sec": 54068.72629308536,
+        "peak_memory_gb": 2.953171456
+      },
+      "16384": {
+        "seq_len": 16384,
+        "latency_sec": 0.3631369272867839,
+        "tokens_per_sec": 45117.967270403475,
+        "peak_memory_gb": 3.6956288
+      },
+      "32768": {
+        "seq_len": 32768,
+        "latency_sec": 0.9780624707539877,
+        "tokens_per_sec": 33502.97243767995,
+        "peak_memory_gb": 5.180543488
+      }
+    },
+    "pi": {
+      "2048": {
+        "seq_len": 2048,
+        "latency_sec": 0.032602787017822266,
+        "tokens_per_sec": 62816.71560411273,
+        "peak_memory_gb": 2.397377024
+      },
+      "4096": {
+        "seq_len": 4096,
+        "latency_sec": 0.07240064938863118,
+        "tokens_per_sec": 56574.078196640876,
+        "peak_memory_gb": 2.581942784
+      },
+      "8192": {
+        "seq_len": 8192,
+        "latency_sec": 0.15198222796122232,
+        "tokens_per_sec": 53901.03902207669,
+        "peak_memory_gb": 2.953171456
+      },
+      "16384": {
+        "seq_len": 16384,
+        "latency_sec": 0.3644150098164876,
+        "tokens_per_sec": 44959.728767074295,
+        "peak_memory_gb": 3.6956288
+      },
+      "32768": {
+        "seq_len": 32768,
+        "latency_sec": 0.9798739751180013,
+        "tokens_per_sec": 33441.03510459487,
+        "peak_memory_gb": 5.180543488
+      }
+    },
+    "ntk": {
+      "2048": {
+        "seq_len": 2048,
+        "latency_sec": 0.03258522351582845,
+        "tokens_per_sec": 62850.57394205606,
+        "peak_memory_gb": 2.397377536
+      },
+      "4096": {
+        "seq_len": 4096,
+        "latency_sec": 0.07240804036458333,
+        "tokens_per_sec": 56568.30345602698,
+        "peak_memory_gb": 2.581943296
+      },
+      "8192": {
+        "seq_len": 8192,
+        "latency_sec": 0.15184267361958823,
+        "tokens_per_sec": 53950.577954939305,
+        "peak_memory_gb": 2.953171968
+      },
+      "16384": {
+        "seq_len": 16384,
+        "latency_sec": 0.3636542161305745,
+        "tokens_per_sec": 45053.78811314846,
+        "peak_memory_gb": 3.695629312
+      },
+      "32768": {
+        "seq_len": 32768,
+        "latency_sec": 0.9798779487609863,
+        "tokens_per_sec": 33440.89949307843,
+        "peak_memory_gb": 5.180544
+      }
+    },
+    "pepe": {
+      "2048": {
+        "seq_len": 2048,
+        "latency_sec": 0.03266183535257975,
+        "tokens_per_sec": 62703.151182171445,
+        "peak_memory_gb": 2.397377024
+      },
+      "4096": {
+        "seq_len": 4096,
+        "latency_sec": 0.07236615816752116,
+        "tokens_per_sec": 56601.04258288975,
+        "peak_memory_gb": 2.581942784
+      },
+      "8192": {
+        "seq_len": 8192,
+        "latency_sec": 0.1519757111867269,
+        "tokens_per_sec": 53903.35031849132,
+        "peak_memory_gb": 2.953171456
+      },
+      "16384": {
+        "seq_len": 16384,
+        "latency_sec": 0.36352070172627765,
+        "tokens_per_sec": 45070.3355330139,
+        "peak_memory_gb": 3.6956288
+      },
+      "32768": {
+        "seq_len": 32768,
+        "latency_sec": 0.9798229535420736,
+        "tokens_per_sec": 33442.77645419841,
+        "peak_memory_gb": 5.180543488
+      }
+    },
+    "yarn": {
+      "2048": {
+        "seq_len": 2048,
+        "latency_sec": 0.032601515452067055,
+        "tokens_per_sec": 62819.165661519866,
+        "peak_memory_gb": 2.397377536
+      },
+      "4096": {
+        "seq_len": 4096,
+        "latency_sec": 0.0722964604695638,
+        "tokens_per_sec": 56655.609049137085,
+        "peak_memory_gb": 2.581943296
+      },
+      "8192": {
+        "seq_len": 8192,
+        "latency_sec": 0.15146327018737793,
+        "tokens_per_sec": 54085.719857134536,
+        "peak_memory_gb": 2.953171968
+      },
+      "16384": {
+        "seq_len": 16384,
+        "latency_sec": 0.36227647463480633,
+        "tokens_per_sec": 45225.1281745963,
+        "peak_memory_gb": 3.695629312
+      },
+      "32768": {
+        "seq_len": 32768,
+        "latency_sec": 0.9783854484558105,
+        "tokens_per_sec": 33491.91267277928,
+        "peak_memory_gb": 5.180544
+      }
+    }
+  }
+}

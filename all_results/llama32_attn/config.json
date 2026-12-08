@@ -1,0 +1,39 @@
+{
+  "model": "/content/drive/MyDrive/Mistral-7B-Instruct-v0.1",
+  "methods": [
+    "all"
+  ],
+  "seq_lens": [
+    2048,
+    4096,
+    8192
+  ],
+  "datasets": [
+    "wikitext103"
+  ],
+  "scaling_factor": 8.0,
+  "n_windows": 10,
+  "niah_depths": [
+    0.1,
+    0.5,
+    0.9
+  ],
+  "niah_lengths": [
+    4096,
+    8192
+  ],
+  "niah_trials": 1,
+  "attn_seq_len": 8192,
+  "do_ppl": false,
+  "do_niah": false,
+  "do_attn": true,
+  "do_latency": false,
+  "do_all": false,
+  "out_dir": "/content/drive/MyDrive/rope_bakeoff",
+  "drive_subdir": "MyDrive/rope_bakeoff",
+  "run_name": "llama32_attn",
+  "dtype": "float16",
+  "override_l_train": 8192,
+  "attn_impl": "eager",
+  "save_model": false
+}

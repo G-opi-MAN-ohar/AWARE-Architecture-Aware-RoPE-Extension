@@ -1,0 +1,59 @@
+{
+  "model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+  "methods": [
+    "pepe"
+  ],
+  "seq_lens": [
+    2048,
+    4096
+  ],
+  "datasets": [
+    "wikitext103"
+  ],
+  "perplexity": {
+    "pepe": {
+      "wikitext103": {
+        "2048": {
+          "ppl": 9.323248347877652,
+          "nll": 2.2325111031532288,
+          "tokens": 8188,
+          "n_windows": 4,
+          "elapsed_sec": 2.9398016929626465,
+          "tokens_per_sec": 2785.2218806460965,
+          "peak_memory_gb": 3.567080448,
+          "seq_len": 2048,
+          "dataset": "wikitext103"
+        },
+        "4096": {
+          "ppl": 12.390804939703353,
+          "nll": 2.5169546604156494,
+          "tokens": 16380,
+          "n_windows": 4,
+          "elapsed_sec": 7.9529924392700195,
+          "tokens_per_sec": 2059.602108901724,
+          "peak_memory_gb": 7.087707136,
+          "seq_len": 4096,
+          "dataset": "wikitext103"
+        }
+      }
+    }
+  },
+  "niah": {},
+  "attention": {},
+  "latency": {
+    "pepe": {
+      "2048": {
+        "seq_len": 2048,
+        "latency_sec": 0.654015302658081,
+        "tokens_per_sec": 3131.4252001083432,
+        "peak_memory_gb": 3.389870592
+      },
+      "4096": {
+        "seq_len": 4096,
+        "latency_sec": 1.9999725023905437,
+        "tokens_per_sec": 2048.0281579392213,
+        "peak_memory_gb": 6.733287936
+      }
+    }
+  }
+}

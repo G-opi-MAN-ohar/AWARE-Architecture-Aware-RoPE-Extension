@@ -1,0 +1,1091 @@
+{
+  "model": "/content/drive/MyDrive/Llama-3.2-3B-Instruct",
+  "methods": [
+    "base",
+    "pi",
+    "ntk",
+    "pepe",
+    "yarn"
+  ],
+  "seq_lens": [
+    8192,
+    16384,
+    32768,
+    65536
+  ],
+  "datasets": [
+    "wikitext103"
+  ],
+  "perplexity": {
+    "base": {
+      "wikitext103": {
+        "8192": {
+          "ppl": 5766.695687149186,
+          "nll": 8.659854524258714,
+          "tokens": 65528,
+          "n_windows": 8,
+          "elapsed_sec": 4.4620888233184814,
+          "tokens_per_sec": 14685.498786477865,
+          "peak_memory_gb": 10.637303296,
+          "seq_len": 8192,
+          "dataset": "wikitext103"
+        },
+        "16384": {
+          "ppl": 13335.570899659237,
+          "nll": 9.49819024782263,
+          "tokens": 131064,
+          "n_windows": 8,
+          "elapsed_sec": 7.158802270889282,
+          "tokens_per_sec": 18308.090521365797,
+          "peak_memory_gb": 12.738715136,
+          "seq_len": 16384,
+          "dataset": "wikitext103"
+        },
+        "32768": {
+          "ppl": 20912.616663742447,
+          "nll": 9.948107923940245,
+          "tokens": 262136,
+          "n_windows": 8,
+          "elapsed_sec": 17.92554783821106,
+          "tokens_per_sec": 14623.597692295732,
+          "peak_memory_gb": 18.799876608,
+          "seq_len": 32768,
+          "dataset": "wikitext103"
+        },
+        "65536": {
+          "ppl": 34032.053118507894,
+          "nll": 10.43505809827883,
+          "tokens": 262140,
+          "n_windows": 4,
+          "elapsed_sec": 25.601819038391113,
+          "tokens_per_sec": 10239.116197443194,
+          "peak_memory_gb": 31.165209088,
+          "seq_len": 65536,
+          "dataset": "wikitext103"
+        }
+      }
+    },
+    "pi": {
+      "wikitext103": {
+        "8192": {
+          "ppl": 438.76680938834477,
+          "nll": 6.083968086042417,
+          "tokens": 65528,
+          "n_windows": 8,
+          "elapsed_sec": 3.2996420860290527,
+          "tokens_per_sec": 19859.12359326812,
+          "peak_memory_gb": 10.637303296,
+          "seq_len": 8192,
+          "dataset": "wikitext103"
+        },
+        "16384": {
+          "ppl": 1007.4635587886564,
+          "nll": 6.915191123229873,
+          "tokens": 131064,
+          "n_windows": 8,
+          "elapsed_sec": 7.272286653518677,
+          "tokens_per_sec": 18022.39188915704,
+          "peak_memory_gb": 12.738715136,
+          "seq_len": 16384,
+          "dataset": "wikitext103"
+        },
+        "32768": {
+          "ppl": 2450.6562483030866,
+          "nll": 7.804111124121878,
+          "tokens": 262136,
+          "n_windows": 8,
+          "elapsed_sec": 18.088761806488037,
+          "tokens_per_sec": 14491.649721761367,
+          "peak_memory_gb": 18.799876608,
+          "seq_len": 32768,
+          "dataset": "wikitext103"
+        },
+        "65536": {
+          "ppl": 8938.52088449557,
+          "nll": 9.098125405317768,
+          "tokens": 262140,
+          "n_windows": 4,
+          "elapsed_sec": 25.716267824172974,
+          "tokens_per_sec": 10193.547593776093,
+          "peak_memory_gb": 31.165209088,
+          "seq_len": 65536,
+          "dataset": "wikitext103"
+        }
+      }
+    },
+    "ntk": {
+      "wikitext103": {
+        "8192": {
+          "ppl": 147.46167526327503,
+          "nll": 4.993568313294984,
+          "tokens": 65528,
+          "n_windows": 8,
+          "elapsed_sec": 3.2750349044799805,
+          "tokens_per_sec": 20008.3363723431,
+          "peak_memory_gb": 10.637303808,
+          "seq_len": 8192,
+          "dataset": "wikitext103"
+        },
+        "16384": {
+          "ppl": 731.0997271527654,
+          "nll": 6.594549876098223,
+          "tokens": 131064,
+          "n_windows": 8,
+          "elapsed_sec": 7.267225742340088,
+          "tokens_per_sec": 18034.94272049359,
+          "peak_memory_gb": 12.738715648,
+          "seq_len": 16384,
+          "dataset": "wikitext103"
+        },
+        "32768": {
+          "ppl": 3054.6026036881394,
+          "nll": 8.024404782518664,
+          "tokens": 262136,
+          "n_windows": 8,
+          "elapsed_sec": 18.090907335281372,
+          "tokens_per_sec": 14489.931054412918,
+          "peak_memory_gb": 18.79987712,
+          "seq_len": 32768,
+          "dataset": "wikitext103"
+        },
+        "65536": {
+          "ppl": 6293.806794685804,
+          "nll": 8.747321380408012,
+          "tokens": 262140,
+          "n_windows": 4,
+          "elapsed_sec": 25.7711660861969,
+          "tokens_per_sec": 10171.833091417731,
+          "peak_memory_gb": 31.1652096,
+          "seq_len": 65536,
+          "dataset": "wikitext103"
+        }
+      }
+    },
+    "pepe": {
+      "wikitext103": {
+        "8192": {
+          "ppl": 5766.245975679152,
+          "nll": 8.659776536962253,
+          "tokens": 65528,
+          "n_windows": 8,
+          "elapsed_sec": 3.3000643253326416,
+          "tokens_per_sec": 19856.58264203528,
+          "peak_memory_gb": 10.637303296,
+          "seq_len": 8192,
+          "dataset": "wikitext103"
+        },
+        "16384": {
+          "ppl": 7587.559819337391,
+          "nll": 8.934265319269116,
+          "tokens": 131064,
+          "n_windows": 8,
+          "elapsed_sec": 7.261239290237427,
+          "tokens_per_sec": 18049.811438691,
+          "peak_memory_gb": 12.738715136,
+          "seq_len": 16384,
+          "dataset": "wikitext103"
+        },
+        "32768": {
+          "ppl": 6830.0826110801645,
+          "nll": 8.829092047818213,
+          "tokens": 262136,
+          "n_windows": 8,
+          "elapsed_sec": 18.127305269241333,
+          "tokens_per_sec": 14460.836627758239,
+          "peak_memory_gb": 18.799876608,
+          "seq_len": 32768,
+          "dataset": "wikitext103"
+        },
+        "65536": {
+          "ppl": 6619.28279313498,
+          "nll": 8.797742303656324,
+          "tokens": 262140,
+          "n_windows": 4,
+          "elapsed_sec": 25.791898488998413,
+          "tokens_per_sec": 10163.65662697596,
+          "peak_memory_gb": 31.165209088,
+          "seq_len": 65536,
+          "dataset": "wikitext103"
+        }
+      }
+    },
+    "yarn": {
+      "wikitext103": {
+        "8192": {
+          "ppl": 2888.532961113119,
+          "nll": 7.96850402630841,
+          "tokens": 65528,
+          "n_windows": 8,
+          "elapsed_sec": 3.272590160369873,
+          "tokens_per_sec": 20023.283328760583,
+          "peak_memory_gb": 10.637303808,
+          "seq_len": 8192,
+          "dataset": "wikitext103"
+        },
+        "16384": {
+          "ppl": 6366.167489660367,
+          "nll": 8.75875291752741,
+          "tokens": 131064,
+          "n_windows": 8,
+          "elapsed_sec": 7.22937798500061,
+          "tokens_per_sec": 18129.36054414769,
+          "peak_memory_gb": 12.738715648,
+          "seq_len": 16384,
+          "dataset": "wikitext103"
+        },
+        "32768": {
+          "ppl": 12315.141327435036,
+          "nll": 9.418584786528987,
+          "tokens": 262136,
+          "n_windows": 8,
+          "elapsed_sec": 18.051483869552612,
+          "tokens_per_sec": 14521.576281169,
+          "peak_memory_gb": 18.79987712,
+          "seq_len": 32768,
+          "dataset": "wikitext103"
+        },
+        "65536": {
+          "ppl": 18943.527706103163,
+          "nll": 9.849217606318428,
+          "tokens": 262140,
+          "n_windows": 4,
+          "elapsed_sec": 25.702452182769775,
+          "tokens_per_sec": 10199.026852999323,
+          "peak_memory_gb": 31.1652096,
+          "seq_len": 65536,
+          "dataset": "wikitext103"
+        }
+      }
+    }
+  },
+  "niah": {
+    "base": {
+      "context_lengths": [
+        16384,
+        32768,
+        65536
+      ],
+      "depths": [
+        0.1,
+        0.5,
+        0.9
+      ],
+      "matrix": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "trials": [
+        {
+          "context_tokens": 16384,
+          "depth": 0.1,
+          "answer": "question question question question question questionQuestion question question question question question question question question question question question question question question question que",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.1,
+          "answer": "question question question question question questionQuestion question question question question question question question question question question question question question question question que",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.5,
+          "answer": "question question question question question question question question question question question question question question question question question question question question question question qu",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.5,
+          "answer": "question question question question question question question question question question question question question question question question question question question question question question qu",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.9,
+          "answer": "question question question question question question question question question question question question question question question question question question question question question question qu",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.9,
+          "answer": "question question question question question question question question question question question question question question question question question question question question question question qu",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.1,
+          "answer": "QuestionQuestionTheQuestionThe#QuestionThe#QuestionTheQuestion#Question#QuestionThe#QuestionQuestionQuestion#QuestionThe#QuestionQuestionQuestionThe#QuestionQuestion",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.1,
+          "answer": "QuestionQuestionTheQuestionThe#QuestionThe#QuestionTheQuestion#Question#QuestionThe#QuestionQuestionQuestion#QuestionThe#QuestionQuestionQuestionThe#QuestionQuestion",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.5,
+          "answer": "Question#QuestionQuestion#QuestionThe#QuestionTheQuestionTheQuestionTheQuestion#QuestionThe#QuestionQuestionQuestionThe##QuestionQuestionQuestionThe#QuestionQuestion",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.5,
+          "answer": "Question#QuestionQuestion#QuestionThe#QuestionTheQuestionTheQuestionTheQuestion#QuestionThe#QuestionQuestionQuestionThe##QuestionQuestionQuestionThe#QuestionQuestion",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.9,
+          "answer": "QuestionQuestion#QuestionThe#QuestionQuestionQuestionThe#QuestionThe#QuestionQuestionTheQuestionTheQuestion#Question#QuestionQuestionQuestionQuestionQuestionTheQuestion questionQuestion",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.9,
+          "answer": "QuestionQuestion#QuestionThe#QuestionQuestionQuestionThe#QuestionThe#QuestionQuestionTheQuestionTheQuestion#Question#QuestionQuestionQuestionQuestionQuestionTheQuestion questionQuestion",
+          "found": 0
+        },
+        {
+          "context_tokens": 65536,
+          "depth": 0.1,
+          "answer": "Question# questionQuestion questionQuestionQuestionTheQuestionQuestionQuestionQuestion questionQuestionQuestionQuestionQuestionQuestionQuestion questionQuestion questionQuestionQuestionQuestionQuestio",
+          "found": 0
+        },
+        {
+          "context_tokens": 65536,
+          "depth": 0.1,
+          "answer": "Question# questionQuestion questionQuestionQuestionTheQuestionQuestionQuestionQuestion questionQuestionQuestionQuestionQuestionQuestionQuestion questionQuestion questionQuestionQuestionQuestionQuestio",
+          "found": 0
+        },
+        {
+          "context_tokens": 65536,
+          "depth": 0.5,
+          "answer": "Question#Question questionQuestion questionQuestion#QuestionQuestionQuestionQuestion questionQuestionQuestionQuestionQuestionQuestion question questionQuestion questionQuestionQuestion questionQuestio",
+          "found": 0
+        },
+        {
+          "context_tokens": 65536,
+          "depth": 0.5,
+          "answer": "Question#Question questionQuestion questionQuestion#QuestionQuestionQuestionQuestion questionQuestionQuestionQuestionQuestionQuestion question questionQuestion questionQuestionQuestion questionQuestio",
+          "found": 0
+        },
+        {
+          "context_tokens": 65536,
+          "depth": 0.9,
+          "answer": "Question questionQuestion questionQuestion questionQuestionQuestion Question questionQuestionQuestion questionQuestionQuestionQuestionQuestion question question questionQuestionQuestionQuestionQuestio",
+          "found": 0
+        },
+        {
+          "context_tokens": 65536,
+          "depth": 0.9,
+          "answer": "Question questionQuestion questionQuestion questionQuestionQuestion Question questionQuestionQuestion questionQuestionQuestionQuestionQuestion question question questionQuestionQuestionQuestionQuestio",
+          "found": 0
+        }
+      ]
+    },
+    "pi": {
+      "context_lengths": [
+        16384,
+        32768,
+        65536
+      ],
+      "depths": [
+        0.1,
+        0.5,
+        0.9
+      ],
+      "matrix": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "trials": [
+        {
+          "context_tokens": 16384,
+          "depth": 0.1,
+          "answer": "v of the of the. and of the the the the the the the the of the of the of the of the and of the and of the and of",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.1,
+          "answer": "v of the of the. and of the the the the the the the the of the of the of the of the and of the and of the and of",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.5,
+          "answer": "the of the of the of the of the and of the and of the and of the and of the and of the and of the and the and the and",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.5,
+          "answer": "the of the of the of the of the and of the and of the and of the and of the and of the and of the and the and the and",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.9,
+          "answer": "the of the of the of the of the and of the and of the and of the and of the and of the and of the and the and the and",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.9,
+          "answer": "the of the of the of the of the and of the and of the and of the and of the and of the and of the and the and the and",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.1,
+          "answer": "mmmmmmmmmmmmb is question. b is sameb is sameb sameb sameb sameb Exm",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.1,
+          "answer": "mmmmmmmmmmmmb is question. b is sameb is sameb sameb sameb sameb Exm",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.5,
+          "answer": "mmmmmmmmmmmmb is question.The sameb is samemmmmmmmmmmm",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.5,
+          "answer": "mmmmmmmmmmmmb is question.The sameb is samemmmmmmmmmmm",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.9,
+          "answer": "mmmmmmmmmmmmmmmmmmmb Exmb Exmb Exmb is samem",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.9,
+          "answer": "mmmmmmmmmmmmmmmmmmmb Exmb Exmb Exmb is samem",
+          "found": 0
+        },
+        {
+          "context_tokens": 65536,
+          "depth": 0.1,
+          "answer": "question question question question question question question question question question question question question question question question question question question question question question qu",
+          "found": 0
+        },
+        {
+          "context_tokens": 65536,
+          "depth": 0.1,
+          "answer": "question question question question question question question question question question question question question question question question question question question question question question qu",
+          "found": 0
+        },
+        {
+          "context_tokens": 65536,
+          "depth": 0.5,
+          "answer": "question question question question question question question question question question question question question question question question question question question question question question qu",
+          "found": 0
+        },
+        {
+          "context_tokens": 65536,
+          "depth": 0.5,
+          "answer": "question question question question question question question question question question question question question question question question question question question question question question qu",
+          "found": 0
+        },
+        {
+          "context_tokens": 65536,
+          "depth": 0.9,
+          "answer": "question question question question question question question question question question question question question question question question question question question question question question qu",
+          "found": 0
+        },
+        {
+          "context_tokens": 65536,
+          "depth": 0.9,
+          "answer": "question question question question question question question question question question question question question question question question question question question question question question qu",
+          "found": 0
+        }
+      ]
+    },
+    "ntk": {
+      "context_lengths": [
+        16384,
+        32768,
+        65536
+      ],
+      "depths": [
+        0.1,
+        0.5,
+        0.9
+      ],
+      "matrix": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "trials": [
+        {
+          "context_tokens": 16384,
+          "depth": 0.1,
+          "answer": "The. The- and. The. . The. . The. and. and. . The - and. and. The- and theThe - and",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.1,
+          "answer": "The. The- and. The. . The. . The. and. and. . The - and. and. The- and theThe - and",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.5,
+          "answer": "and. . . . The- and the. and. and. and. and. and. . of the. . The. . The- and of",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.5,
+          "answer": "and. . . . The- and the. and. and. and. and. and. . of the. . The. . The- and of",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.9,
+          "answer": "and of the. . The- and theThe - and theThe. and. and. . The. . . The. . The. . The-",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.9,
+          "answer": "and of the. . The- and theThe - and theThe. and. and. . The. . . The. . The. . The-",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.1,
+          "answer": "NTheththththththththththththththMMMMMMmThebthMMMMMm",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.1,
+          "answer": "NTheththththththththththththththMMMMMMmThebthMMMMMm",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.5,
+          "answer": "ththththMMMThebMMthththththththththththMMMMMMMMthth",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.5,
+          "answer": "ththththMMMThebMMthththththththththththMMMMMMMMthth",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.9,
+          "answer": "MMththMMMThebMMththththththththththththththththththththth",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.9,
+          "answer": "MMththMMMThebMMththththththththththththththththththththth",
+          "found": 0
+        },
+        {
+          "context_tokens": 65536,
+          "depth": 0.1,
+          "answer": "question question question question question question question question question question question question question question question question question question question question question question qu",
+          "found": 0
+        },
+        {
+          "context_tokens": 65536,
+          "depth": 0.1,
+          "answer": "question question question question question question question question question question question question question question question question question question question question question question qu",
+          "found": 0
+        },
+        {
+          "context_tokens": 65536,
+          "depth": 0.5,
+          "answer": "question question question question question question question question question question question question question question question question question question question question question question qu",
+          "found": 0
+        },
+        {
+          "context_tokens": 65536,
+          "depth": 0.5,
+          "answer": "question question question question question question question question question question question question question question question question question question question question question question qu",
+          "found": 0
+        },
+        {
+          "context_tokens": 65536,
+          "depth": 0.9,
+          "answer": "question question question question question question question question question question question question question question question question question question question question question question qu",
+          "found": 0
+        },
+        {
+          "context_tokens": 65536,
+          "depth": 0.9,
+          "answer": "question question question question question question question question question question question question question question question question question question question question question question qu",
+          "found": 0
+        }
+      ]
+    },
+    "pepe": {
+      "context_lengths": [
+        16384,
+        32768,
+        65536
+      ],
+      "depths": [
+        0.1,
+        0.5,
+        0.9
+      ],
+      "matrix": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "trials": [
+        {
+          "context_tokens": 16384,
+          "depth": 0.1,
+          "answer": "question question is\u2019s\u2019s\u2019s\u2019s\u2019s\u2019s\u2019s\u2019s\u2019s\u2019s\u2019s's's's's's's's is question question question question question is is is is is",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.1,
+          "answer": "question question is\u2019s\u2019s\u2019s\u2019s\u2019s\u2019s\u2019s\u2019s\u2019s\u2019s\u2019s's's's's's's's is question question question question question is is is is is",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.5,
+          "answer": "question question question question question question question question question is is is own question question question question question question is is is is's's is is is question question question ",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.5,
+          "answer": "question question question question question question question question question is is is own question question question question question question is is is is's's is is is question question question ",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.9,
+          "answer": "question question question question question question question question question is is own question question question question question question question is is is is is isQuestion own question questio",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.9,
+          "answer": "question question question question question question question question question is is own question question question question question question question is is is is is isQuestion own question questio",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.1,
+          "answer": "The question question question question question question question question question question question question question question question question question question question question question questio",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.1,
+          "answer": "The question question question question question question question question question question question question question question question question question question question question question questio",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.5,
+          "answer": "The question question question question question question question question question question question question question question question question question question question question question questio",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.5,
+          "answer": "The question question question question question question question question question question question question question question question question question question question question question questio",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.9,
+          "answer": "The question question question question question question question question question question question question question question question question question question question question question questio",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.9,
+          "answer": "The question question question question question question question question question question question question question question question question question question question question question questio",
+          "found": 0
+        },
+        {
+          "context_tokens": 65536,
+          "depth": 0.1,
+          "answer": "question question question question question question question question question question question question question question question question question question question question question question qu",
+          "found": 0
+        },
+        {
+          "context_tokens": 65536,
+          "depth": 0.1,
+          "answer": "question question question question question question question question question question question question question question question question question question question question question question qu",
+          "found": 0
+        },
+        {
+          "context_tokens": 65536,
+          "depth": 0.5,
+          "answer": "question question question question question question question question question question question question question question question question question question question question question question qu",
+          "found": 0
+        },
+        {
+          "context_tokens": 65536,
+          "depth": 0.5,
+          "answer": "question question question question question question question question question question question question question question question question question question question question question question qu",
+          "found": 0
+        },
+        {
+          "context_tokens": 65536,
+          "depth": 0.9,
+          "answer": "question question question question question question question question question question question question question question question question question question question question question question qu",
+          "found": 0
+        },
+        {
+          "context_tokens": 65536,
+          "depth": 0.9,
+          "answer": "question question question question question question question question question question question question question question question question question question question question question question qu",
+          "found": 0
+        }
+      ]
+    },
+    "yarn": {
+      "context_lengths": [
+        16384,
+        32768,
+        65536
+      ],
+      "depths": [
+        0.1,
+        0.5,
+        0.9
+      ],
+      "matrix": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "trials": [
+        {
+          "context_tokens": 16384,
+          "depth": 0.1,
+          "answer": "is question question question question is is is is is is is is is is is is question question question question question question question question question question question question question question",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.1,
+          "answer": "is question question question question is is is is is is is is is is is is question question question question question question question question question question question question question question",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.5,
+          "answer": "is question question is question is question question question question question question question question question question question question question question question question question question qu",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.5,
+          "answer": "is question question is question is question question question question question question question question question question question question question question question question question question qu",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.9,
+          "answer": "is question question question question question question question question question question question question question question question question question question question question question question",
+          "found": 0
+        },
+        {
+          "context_tokens": 16384,
+          "depth": 0.9,
+          "answer": "is question question question question question question question question question question question question question question question question question question question question question question",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.1,
+          "answer": "Oisight isand isand isisight isight is is is is is is is is is is is is is is is is is is is is",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.1,
+          "answer": "Oisight isand isand isisight isight is is is is is is is is is is is is is is is is is is is is",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.5,
+          "answer": "is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is isis",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.5,
+          "answer": "is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is isis",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.9,
+          "answer": "is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is isdone",
+          "found": 0
+        },
+        {
+          "context_tokens": 32768,
+          "depth": 0.9,
+          "answer": "is is is is is is is is is is is is is is is is is is is is is is is is is is is is is is isdone",
+          "found": 0
+        },
+        {
+          "context_tokens": 65536,
+          "depth": 0.1,
+          "answer": "theb question is5 question is is} question is##}\nthe questionthe question}\n}\n}\n is question question question question question question question question question question question",
+          "found": 0
+        },
+        {
+          "context_tokens": 65536,
+          "depth": 0.1,
+          "answer": "theb question is5 question is is} question is##}\nthe questionthe question}\n}\n}\n is question question question question question question question question question question question",
+          "found": 0
+        },
+        {
+          "context_tokens": 65536,
+          "depth": 0.5,
+          "answer": "b question}\nth questioninthe questionthe is is}\n ism questionthe}\n questionthe questioninthe question} question is question is is isth question",
+          "found": 0
+        },
+        {
+          "context_tokens": 65536,
+          "depth": 0.5,
+          "answer": "b question}\nth questioninthe questionthe is is}\n ism questionthe}\n questionthe questioninthe question} question is question is is isth question",
+          "found": 0
+        },
+        {
+          "context_tokens": 65536,
+          "depth": 0.9,
+          "answer": "th questionth questionthe}\nthe is is is is}\n questiontheb questiontheb questionth questionth questionthe is question is question is isbth",
+          "found": 0
+        },
+        {
+          "context_tokens": 65536,
+          "depth": 0.9,
+          "answer": "th questionth questionthe}\nthe is is is is}\n questiontheb questiontheb questionth questionth questionthe is question is question is isbth",
+          "found": 0
+        }
+      ]
+    }
+  },
+  "attention": {},
+  "latency": {
+    "base": {
+      "8192": {
+        "seq_len": 8192,
+        "latency_sec": 0.38161412874857586,
+        "tokens_per_sec": 21466.710435653837,
+        "peak_memory_gb": 9.525811712
+      },
+      "16384": {
+        "seq_len": 16384,
+        "latency_sec": 0.8603459993998209,
+        "tokens_per_sec": 19043.501116329375,
+        "peak_memory_gb": 12.617079296
+      },
+      "32768": {
+        "seq_len": 32768,
+        "latency_sec": 2.173220237096151,
+        "tokens_per_sec": 15078.085249097663,
+        "peak_memory_gb": 18.799614464
+      },
+      "65536": {
+        "seq_len": 65536,
+        "latency_sec": 6.2617902755737305,
+        "tokens_per_sec": 10466.01644511247,
+        "peak_memory_gb": 31.1646848
+      }
+    },
+    "pi": {
+      "8192": {
+        "seq_len": 8192,
+        "latency_sec": 0.3822630246480306,
+        "tokens_per_sec": 21430.270446750113,
+        "peak_memory_gb": 9.525811712
+      },
+      "16384": {
+        "seq_len": 16384,
+        "latency_sec": 0.8616821765899658,
+        "tokens_per_sec": 19013.971096441022,
+        "peak_memory_gb": 12.617079296
+      },
+      "32768": {
+        "seq_len": 32768,
+        "latency_sec": 2.175428628921509,
+        "tokens_per_sec": 15062.778693063847,
+        "peak_memory_gb": 18.799614464
+      },
+      "65536": {
+        "seq_len": 65536,
+        "latency_sec": 6.271329402923584,
+        "tokens_per_sec": 10450.096907594785,
+        "peak_memory_gb": 31.1646848
+      }
+    },
+    "ntk": {
+      "8192": {
+        "seq_len": 8192,
+        "latency_sec": 0.38173524538675946,
+        "tokens_per_sec": 21459.89949578845,
+        "peak_memory_gb": 9.525812224
+      },
+      "16384": {
+        "seq_len": 16384,
+        "latency_sec": 0.8615639209747314,
+        "tokens_per_sec": 19016.580895662322,
+        "peak_memory_gb": 12.617079808
+      },
+      "32768": {
+        "seq_len": 32768,
+        "latency_sec": 2.1750523249308267,
+        "tokens_per_sec": 15065.384691856607,
+        "peak_memory_gb": 18.799614976
+      },
+      "65536": {
+        "seq_len": 65536,
+        "latency_sec": 6.253124554951985,
+        "tokens_per_sec": 10480.52048605055,
+        "peak_memory_gb": 31.164685312
+      }
+    },
+    "pepe": {
+      "8192": {
+        "seq_len": 8192,
+        "latency_sec": 0.3830263614654541,
+        "tokens_per_sec": 21387.561860383474,
+        "peak_memory_gb": 9.525811712
+      },
+      "16384": {
+        "seq_len": 16384,
+        "latency_sec": 0.8616518974304199,
+        "tokens_per_sec": 19014.639263094108,
+        "peak_memory_gb": 12.617079296
+      },
+      "32768": {
+        "seq_len": 32768,
+        "latency_sec": 2.174604892730713,
+        "tokens_per_sec": 15068.484444938545,
+        "peak_memory_gb": 18.799614464
+      },
+      "65536": {
+        "seq_len": 65536,
+        "latency_sec": 6.272661209106445,
+        "tokens_per_sec": 10447.878151757497,
+        "peak_memory_gb": 31.1646848
+      }
+    },
+    "yarn": {
+      "8192": {
+        "seq_len": 8192,
+        "latency_sec": 0.38223814964294434,
+        "tokens_per_sec": 21431.665069675273,
+        "peak_memory_gb": 9.525812224
+      },
+      "16384": {
+        "seq_len": 16384,
+        "latency_sec": 0.8593282699584961,
+        "tokens_per_sec": 19066.054932408213,
+        "peak_memory_gb": 12.617079808
+      },
+      "32768": {
+        "seq_len": 32768,
+        "latency_sec": 2.1681817372639975,
+        "tokens_per_sec": 15113.12425375815,
+        "peak_memory_gb": 18.799614976
+      },
+      "65536": {
+        "seq_len": 65536,
+        "latency_sec": 6.253487745920817,
+        "tokens_per_sec": 10479.911796860795,
+        "peak_memory_gb": 31.164685312
+      }
+    }
+  }
+}

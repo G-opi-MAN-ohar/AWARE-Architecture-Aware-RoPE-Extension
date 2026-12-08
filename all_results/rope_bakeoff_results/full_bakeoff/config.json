@@ -1,0 +1,37 @@
+{
+  "model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+  "methods": [
+    "all"
+  ],
+  "seq_lens": [
+    2048,
+    4096,
+    8192
+  ],
+  "datasets": [
+    "wikitext103"
+  ],
+  "scaling_factor": 4.0,
+  "n_windows": 8,
+  "niah_depths": [
+    0.1,
+    0.5,
+    0.9
+  ],
+  "niah_lengths": [
+    4096,
+    8192
+  ],
+  "niah_trials": 1,
+  "attn_seq_len": 4096,
+  "do_ppl": true,
+  "do_niah": true,
+  "do_attn": true,
+  "do_latency": true,
+  "do_all": true,
+  "out_dir": null,
+  "drive_subdir": "MyDrive/rope_bakeoff",
+  "run_name": "full_bakeoff",
+  "dtype": "float16",
+  "save_model": false
+}
